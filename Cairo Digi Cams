@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Camera Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: black;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        button {
+            background: black;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #444;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Digital Camera Store</h1>
+    <p>Best Cameras with Best Prices</p>
+</header>
+
+<section class="products">
+    <div class="card">
+        <img src="https://via.placeholder.com/250" alt="Camera">
+        <h3>Canon EOS 2000D</h3>
+        <p>$450</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250" alt="Camera">
+        <h3>Sony Alpha A6000</h3>
+        <p>$550</p>
+        <button>Buy Now</button>
+    </div>
+</section>
+
+</body>
+</html>
